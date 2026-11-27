@@ -1,0 +1,8 @@
+services:
+  podcast-workbench:
+    build: .
+    image: podcast-multitrack-workbench:latest
+    container_name: podcast-workbench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
